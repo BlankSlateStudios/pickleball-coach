@@ -1,0 +1,17 @@
+Third-party assets in this site
+
+models/coach.glb
+  Avatar "Sports_Male_04" and motion clip "m_idle_neutral_01" from Microsoft Rocketbox
+  https://github.com/microsoft/Microsoft-Rocketbox  -  MIT License, Copyright (c) Microsoft Corporation
+  Converted FBX to GLB with FBX2glTF (BSD-3-Clause), then resized (1024 px WebP textures)
+  and meshopt-compressed with glTF-Transform (MIT). The serve is animated in code.
+
+textures/night-sky.jpg
+  HDRI "Preller Drive" by Greg Zaal, Poly Haven  -  CC0 (public domain)
+  https://polyhaven.com/a/preller_drive
+  Tonemapped JPG resized to 4096 x 2048, ground faded to black.
+
+fonts/archivo-black.woff
+  Archivo Black  -  SIL Open Font License (see fonts/OFL.txt)
+
+Court paint, net, chain-link, windscreen, paddle and ball are generated in code.
