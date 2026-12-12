@@ -1,4 +1,4 @@
-:HL["/pickleball-coach/_next/static/chunks/1j1ch964zeleh.css","style"]
+:HL["/pickleball-coach/_next/static/chunks/1_j67sdz2-fe5.css","style"]
 :HL["/pickleball-coach/_next/static/media/db545dba463279ae-s.p.1cp9-4nby68jc.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 1:[["children",{"s":"__PAGE__","h":160}]]
-0:{"b":"01BYKaBuP_dnbu-2haI63","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"bhzABG3jlLNNPomxD6ywz","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
